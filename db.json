@@ -11,6 +11,12 @@
       "uid_r": "f8433ff4-bb03-4a22-a5b3-b49b8a40e00f",
 	  "ordre": 1,
       "nom": "EMPLACEMENT"
+    },
+	{
+      "uid": "f5f74452-81fe-4b21-960a-31a0d19dcecc",
+      "uid_r": "f8433ff4-bb03-4a22-a5b3-b49b8a40e00f",
+	  "ordre":3,
+      "nom": "AUTRE"
     }
   ]
 }
