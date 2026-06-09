@@ -4,13 +4,13 @@
       "uid": "1cfe6fbe-5308-45bf-b188-e4eca1e3cceb",
       "uid_r": "f8433ff4-bb03-4a22-a5b3-b49b8a40e00f",
 	  "ordre": 2,
-      "nom": "ELECTRICITE"
+      "nom": "ELEC."
     },
 	{
       "uid": "15568821-d393-43d2-9563-6be1605f8bde",
       "uid_r": "f8433ff4-bb03-4a22-a5b3-b49b8a40e00f",
 	  "ordre": 1,
-      "nom": "EMPLACEMENT"
+      "nom": "EMPL."
     },
 	{
       "uid": "f5f74452-81fe-4b21-960a-31a0d19dcecc",
